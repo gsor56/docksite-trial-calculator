@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="A small calculator created for the Docksite submission acceptance test.">
+  <title>Trial Calculator · Docksite acceptance project</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="calculator.js" defer></script>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Docksite acceptance project</p>
+    <h1>Trial Calculator</h1>
+    <p class="intro">Two numbers. One clear answer.</p>
+    <form id="calculator">
+      <label>First number<input name="first" type="number" step="any" required value="12"></label>
+      <label>Operation<select name="operation"><option value="add">Add +</option><option value="subtract">Subtract −</option><option value="multiply">Multiply ×</option><option value="divide">Divide ÷</option></select></label>
+      <label>Second number<input name="second" type="number" step="any" required value="3"></label>
+      <button>Calculate</button>
+    </form>
+    <section class="answer" aria-live="polite" aria-atomic="true"><span>Result</span><output id="result">15</output></section>
+    <p class="note">This is a real working test tool for checking Docksite submission, ownership verification, manual review, project cards and deletion. Calculations stay in your browser. No accounts, cookies or analytics.</p>
+    <a href="https://github.com/gsor56/docksite-trial-calculator">View source</a>
+  </main>
+</body>
+</html>
